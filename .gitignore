@@ -1,0 +1,17 @@
+# ByteRover
+.brv/
+.env
+
+# Python
+__pycache__/
+*.pyc
+*.pyo
+.venv/
+dist/
+*.egg-info/
+
+# Storage (runtime data)
+storage/emails.db
+storage/vectors.faiss
+storage/*.json
+storage/*.idx
